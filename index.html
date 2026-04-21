@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>three.js webgl - FBX loader</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+    <link rel="shortcut icon" href="./assets/img/favicon.png" type="image/x-icon">
+    <link type="text/css" rel="stylesheet" href="./assets/css/main.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="custom-header">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <span><strong>Estudiante:</strong> Nicolas Vite Jesus</span>
+            <span><strong>Materia:</strong> Graficación</span>
+        </div>
+    </header>
+
+    <div id="key-toast">1</div>
+
+    <div id="ui-overlay">
+        <div class="dance-menu p-4 shadow-lg">
+            <h4 class="fw-bold mb-1">DANCE LAB</h4>
+            <p class="text-success small mb-3">Cambia la animación del personaje al presionar un teclado</p>
+            
+            <div class="current-anim-box mb-4">
+                <span class="text-white-50 tiny-label">ANIMACIÓN ACTUAL:</span>
+                <div id="active-name" class="text-success fw-bold">Flair</div>
+            </div>
+
+            <div class="dance-list">
+                <div class="dance-item"><span>Flair</span> <span class="key-badge">1</span></div>
+                <div class="dance-item"><span>Rumba Dancing</span> <span class="key-badge">2</span></div>
+                <div class="dance-item"><span>Shuffling</span> <span class="key-badge">3</span></div>
+                <div class="dance-item"><span>Swing Dancing</span> <span class="key-badge">4</span></div>
+                <div class="dance-item"><span>Chicken Dance</span> <span class="key-badge">5</span></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="custom-footer">
+        GRAFICACIÓN - 2024
+    </footer>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "./assets/build/three.module.js",
+                "three/addons/": "./assets/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>
